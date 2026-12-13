@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="leaf-title">
+  <title id="leaf-title">Green leaf</title>
+  <path fill="#426A51" d="M112 12C98 16 88 15 74 17 45 20 21 36 17 61c-4 19 5 35 21 41 18 7 40-1 54-17 16-18 20-41 20-73Z"/>
+  <path fill="#61876B" d="M112 12C98 16 88 15 74 17 45 20 21 36 17 61c-3 14 2 27 11 35 19-26 44-49 84-84Z"/>
+  <path fill="none" stroke="#DFEBDD" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M29 95c17-26 41-46 65-63M46 74l-4-20m19 4 22 2m-8-13 1-15"/>
+  <path fill="none" stroke="#426A51" stroke-linecap="round" stroke-width="5" d="M29 95c-6 7-10 13-15 21"/>
+</svg>
